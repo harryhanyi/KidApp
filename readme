@@ -1,0 +1,6 @@
+descript:
+The App will have parent portals and kid portals
+Parent can check kids data lists, task history, data analysis.
+Kid will see his tasks of today, which include homeworks and chores
+When kid finish certen task he will get gametime
+Game time has a factor, if kid want to use game time at weekdays, the factor is 0.5, weekend is 1, holiday is 1.5
