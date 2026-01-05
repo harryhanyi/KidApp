@@ -4,3 +4,25 @@ Parent can check kids data lists, task history, data analysis.
 Kid will see his tasks of today, which include homeworks and chores
 When kid finish certen task he will get gametime
 Game time has a factor, if kid want to use game time at weekdays, the factor is 0.5, weekend is 1, holiday is 1.5
+
+Geometry Dash bot
+=================
+This repository also includes a minimal computer-vision bot for Geometry Dash. The bot watches a configurable region of the screen, measures edge density, and presses space to jump whenever the scene becomes visually complex (a proxy for incoming obstacles).
+
+Usage
+-----
+1. Install the dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Update the `ScreenRegion` coordinates in `example_config()` inside `geometry_bot.py` so the capture area covers the lane where obstacles appear in your Geometry Dash window.
+3. Run the bot and start a level:
+   ```bash
+   python geometry_bot.py
+   ```
+   The console shows whether the bot is scanning or jumping along with the current edge score.
+
+Notes
+-----
+- The `cooldown_ms` parameter adds a minimum delay between jumps to avoid accidental double-presses.
+- The simple edge-based heuristic is intentionally lightweight; you can tune `edge_threshold` to make jumping more or less sensitive.
