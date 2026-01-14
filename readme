@@ -1,6 +1,28 @@
-descript:
-The App will have parent portals and kid portals
-Parent can check kids data lists, task history, data analysis.
-Kid will see his tasks of today, which include homeworks and chores
-When kid finish certen task he will get gametime
-Game time has a factor, if kid want to use game time at weekdays, the factor is 0.5, weekend is 1, holiday is 1.5
+# Kid Schedule + Gametime mobile app
+
+A lightweight Expo/React Native experience that lets parents set homework/chores and lets kids finish them to earn gametime. Kid earnings are multiplied by a factor based on the current day type:
+
+- **Weekday:** 0.5x reward
+- **Weekend:** 1.0x reward
+- **Holiday:** 1.5x reward
+
+## Features
+- **Kid portal:** shows today’s tasks, lets kids mark them as complete, and displays a running gametime bank.
+- **Parent portal:** shows balance, task overview, and a simple form to add new chores or homework items.
+- **Flexible factors:** tap a day-type pill to instantly change the earning multiplier.
+- **Task history:** recent completions list the minutes earned and the factor used.
+
+## Running the app
+1. Install dependencies (Expo CLI will be installed automatically if missing):
+   ```bash
+   npm install
+   ```
+2. Start the Expo dev server:
+   ```bash
+   npm start
+   ```
+3. Use the QR code in the terminal/Expo web UI to open the app on a physical device or simulator.
+
+## Notes
+- The UI state is in-memory only; no backend is required to preview the flows.
+- You can adjust the starter tasks and default balance in `App.js`.
